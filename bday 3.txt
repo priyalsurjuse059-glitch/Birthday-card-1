@@ -927,7 +927,7 @@ body{
           <p>Chhoti baat pe Oscar-level reactions dene ke liye!</p>
         </div>
       </article>
-      <article class="roast-award-card" data-roast="Jyada Hawee me Mat udoo ab 💗">
+      <article class="roast-award-card" data-roast="Jyada Hawee Mat udoo ab 💗">
         <div class="award-icon">💗</div>
         <div class="award-info">
           <h3>10/10 friendship Certified</h3>
